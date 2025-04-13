@@ -1,4 +1,4 @@
-**Link for Chromebooks (you need to download it)** https://tinyurl.com/358k52nw
+**Link for Chromebooks** https://tinyurl.com/358k52nw
 
 # SegaCD
 
