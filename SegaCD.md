@@ -1,6 +1,4 @@
 
-# SegaCD
- 
 1. Get your game ROM. Extract the ZIP, and make sure there are multiple tracks/.bin files inside. 
  
 2. Get the BIOS file [here](https://www.dropbox.com/scl/fi/2ellaqdb9msjpvjw59x9o/bios_CD_U.bin?rlkey=87tj33udgbq6asyjijzjcmmue&st=bfcaiyid&dl=0). 
