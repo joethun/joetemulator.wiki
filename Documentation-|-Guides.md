@@ -1,4 +1,4 @@
-**Link for Chromebooks** https://tinyurl.com/358k52nw
+**Emulator link for Chromebooks** https://tinyurl.com/358k52nw
 
 # Guides:
 
