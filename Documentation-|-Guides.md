@@ -6,7 +6,7 @@
  
 2. Get the BIOS file (name it "bios_CD_U"). 
  
-VERY IMPORTANT STEP! DO EXACTLY AS IT SAYS. 👇 
+**VERY IMPORTANT STEP!**DO EXACTLY AS IT SAYS. 
  
 3. Download [CHDMAN](https://www.dropbox.com/scl/fi/z74khougnc8494d2nbxx6/chdman.zip?rlkey=859k3pb9lewvnp5i9y8kqvvse&st=218mhmn6&dl=0). Extract the ZIP. Take the “chdman.exe” and “CUE-GDI-ISO to CHD.bat” and put them inside the game’s folder. Run the “CUE-GDI-ISO to CHD.bat” file and wait. This turns all the tracks/.bin files into 1 large ROM that the emulator can read. You can now delete the CHDMAN files you put inside and the original multitude of tracks/.bin files. 
  
