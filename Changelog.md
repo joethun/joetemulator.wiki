@@ -1,4 +1,3 @@
-# Changelog
 Versioning Scheme: 
 - v1.0.0: Major release
 - v1.1.0: New feature(s)
