@@ -88,6 +88,27 @@ v2.4.1: Made it so your save states stay in the browser instead of you downloadi
 
 v2.5.0: EmulatorJS v4.2.2. [Patch notes](v2.5.0: EmulatorJS v4.2.2. Patch notes :https://github.com/EmulatorJS/EmulatorJS/releases/tag/v4.2.2)
 
+v2.5.1: Fixed Retroarch box being down and to the right of the center of the page.
+
+v2.5.2: Removed buttons on the EmulatorJS page when you're in game, changed icons for others.
+
+v2.5.3: Fixed Retroarch page's keybind and save menu themes being broken.
+
+v2.5.4: Fixed DS touch not working on the Retroarch page.
+
+v2.6.0: You can now quick save state to the browser (meaning no downloading files) on the EmulatorJS page by pressing - for save and = for load. 
+![state](https://github.com/user-attachments/assets/5f34fdeb-892e-4585-accc-313ee211b1ef)
+
+v2.6.1: Changed text on the help page for 27th time and organized JS and CSS files into folders.
+
+v2.6.2: Changed "SAVE SAVED TO BROWSER" to "SAVED STATE TO BROWSER" because save saved sounds weird and it's a state not a save. 
+
+v2.7.0: I said I added 14 systems a while ago, but 12 of them didn't work. Now they do!!! (at least they should) 
+
+v2.7.1: Changed order of some of the systems at the bottom of the EmulatorJS system chooser.
+
+v2.7.2: Changed some theming on the Retroarch page.
+
 
 
 
