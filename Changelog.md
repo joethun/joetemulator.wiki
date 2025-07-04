@@ -1,8 +1,3 @@
-Versioning Scheme: 
-- v1.0.0: Major release
-- v1.1.0: New feature(s)
-- v1.1.1: Patch/Bug Fix(es)
-
 ### v2.4.1 - 7/4/25
 - Changed some theming on the Retroarch page
 - Changed order of some of the systems at the bottom of the EmulatorJS system chooser
