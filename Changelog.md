@@ -4,7 +4,6 @@
 
 ## v2.4.0 - 7/3/25
 - I said I added 14 systems a while ago, but 12 of them didn't work. Now they do!!! (at least they should)
-- Changed "SAVE SAVED TO BROWSER" to "SAVED STATE TO BROWSER" because save saved sounds weird and it's a state not a save
 - Changed text on the help page for 27th time and organized JS and CSS files into folders
 - You can now quick save state to the browser (meaning no downloading files) on the EmulatorJS page by pressing - for save and = for load
 
