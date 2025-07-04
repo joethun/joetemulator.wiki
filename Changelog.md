@@ -1,5 +1,6 @@
 ### v2.4.1 - 7/4/25
 - Changed some theming on the Retroarch page
+- Fixed custom themes not working on Retroarch page
 - Changed order of some of the systems at the bottom of the EmulatorJS system chooser
 - Changed "Panel" text on the custom theme menu to "Panel/Button"
 
