@@ -4,7 +4,7 @@
 
 ## v2.4.0 - 7/3/25
 - I said I added 14 systems a while ago, but 12 of them didn't work. Now they do!!! (at least they should)
-- You can now quick save state to the browser (meaning no downloading files) on the EmulatorJS page by pressing - for save and = for load
+- You can now **quick save state** to the browser (meaning no downloading files) on the EmulatorJS page by pressing - for save and = for load
 - Changed text on the help page for 27th time and organized JS and CSS files into folders
 
 ### v2.3.2 - 7/2/25
