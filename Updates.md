@@ -1,157 +1,129 @@
-## v2.7.2 - 7/4/25
-Changed some theming on the Retroarch page.
+# Organized Changelog - Grouped by Date
 
-## v2.7.1 - 7/4/25
-Changed order of some of the systems at the bottom of the EmulatorJS system chooser.
+## v2.4.1 - 7/4/25
+- Changed some theming on the Retroarch page
+- Changed order of some of the systems at the bottom of the EmulatorJS system chooser
 
-## v2.7.0 - 7/3/25
-I said I added 14 systems a while ago, but 12 of them didn't work. Now they do!!! (at least they should) 
+## v2.4.0 - 7/3/25
+- I said I added 14 systems a while ago, but 12 of them didn't work. Now they do!!! (at least they should)
+- Changed "SAVE SAVED TO BROWSER" to "SAVED STATE TO BROWSER" because save saved sounds weird and it's a state not a save
+- Changed text on the help page for 27th time and organized JS and CSS files into folders
+- You can now quick save state to the browser (meaning no downloading files) on the EmulatorJS page by pressing - for save and = for load
 
-## v2.6.2 - 7/3/25
-Changed "SAVE SAVED TO BROWSER" to "SAVED STATE TO BROWSER" because save saved sounds weird and it's a state not a save. 
+## v2.3.2 - 7/2/25
+- Fixed DS touch not working on the Retroarch page
+- Fixed Retroarch page's keybind and save menu themes being broken
 
-## v2.6.1 - 7/3/25
-Changed text on the help page for 27th time and organized JS and CSS files into folders.
+## v2.3.1 - 7/1/25
+- Removed buttons on the EmulatorJS page when you're in game, changed icons for others
+- Fixed Retroarch box being down and to the right of the center of the page
 
-## v2.6.0 - 7/3/25
-You can now quick save state to the browser (meaning no downloading files) on the EmulatorJS page by pressing - for save and = for load.  
-![state](https://github.com/user-attachments/assets/5f34fdeb-892e-4585-accc-313ee211b1ef)
+## v2.3.0 - 6/14/25
+- EmulatorJS v4.2.2. [Patch notes](https://github.com/EmulatorJS/EmulatorJS/releases/tag/v4.2.2)
+- Made it so your save states stay in the browser instead of you downloading them for the EmulatorJS page
 
-## v2.5.4 - 7/2/25
-Fixed DS touch not working on the Retroarch page.
+## v2.2.5 - 6/5/25
+- The box on the Retroarch page has the same dimensions as the one the EmulatorJS page.
+- Gave Retroarch page the same animations as the EmulatorJS one. 
+- Made it so the Retroarch page has a black background after the game loads and fixed errors.
+- The help page now has a link to the old Retroarch emulator in case you want to use that
 
-## v2.5.3 - 7/2/25
-Fixed Retroarch page's keybind and save menu themes being broken.
+## v2.2.4 - 6/3/25
+- Fixed Retroarch page being completely broken for a week without me fixing it. 🛜
 
-## v2.5.2 - 7/1/25
-Removed buttons on the EmulatorJS page when you're in game, changed icons for others.
+## v2.2.3 - 5/30/25
+- Fixed bold text being different widths between pages
 
-## v2.5.1 - 7/1/25
-Fixed Retroarch box being down and to the right of the center of the page.
+## v2.2.2 - 5/27/25
+- Changed some text on the help page and fixed custom theme bugs
 
-## v2.5.0 - 6/14/25
-EmulatorJS v4.2.2. [Patch notes](https://github.com/EmulatorJS/EmulatorJS/releases/tag/v4.2.2)
+## v2.2.1 - 5/14/25
+- Made some UI improvements to the Custom theme menu
 
-## v2.4.1 - 6/14/25
-Made it so your save states stay in the browser instead of you downloading them for the EmulatorJS page.
+## v2.2.0 - 5/13/25
+- CUSTOM THEMES! YOU CAN CHOOSE ANY COLOR OF THE IMAGINATION TO USE FOR THEMES!!!!!! Also I fixed the bright yellow theme being inconsistent on different pages
+- The EmulatorJS loading screen is now the same as the background color from the theme
 
-## v2.4.0 - 6/5/25
-The box on the Retroarch page has the same dimensions as the one the EmulatorJS page. Gave Retroarch page the same animations as the EmulatorJS one. Made it so the Retroarch page has a black background after the game loads and fixed errors. The help page now has a link to the old Retroarch emulator in case you want to use that. 
+## v2.1.4 - 5/12/25
+- Added some cool animations to the emulatorjs page, the emulatorjs ui matches with the chosen theme in game
 
-## v2.3.4 - 6/3/25
-Fixed Retroarch page being completely broken for a week without me fixing it. 🛜
+## v2.1.3 - 5/11/25
+- Changed some UI in the emulatorjs page, everything uses local files now
 
-## v2.3.3 - 5/30/25
-Fixed bold text being different widths between pages.
+## v2.1.2 - 4/30/25
+- Completly got rid of the old Google site from the help page because it was really bad. 🦐
 
-## v2.3.2 - 5/27/25
-Changed some text on the help page and fixed custom theme bugs.
+## v2.1.1 - 4/24/25
+- I removed the Retroarch animations in the last update, but now I added better ones
 
-## v2.3.1 - 5/14/25
-Made some UI improvements to the Custom theme menu.
+## v2.1.0- 4/18/25
+- Changed the EmulatorJS page to look similar to the Retroarch one
 
-## v2.3.0 - 5/13/25
-CUSTOM THEMES! YOU CAN CHOOSE ANY COLOR OF THE IMAGINATION TO USE FOR THEMES!!!!!! Also I fixed the bright yellow theme being inconsistent on different pages.  
-Example:  
-![example](https://github.com/user-attachments/assets/08491fb3-d209-4ad8-96ed-8d5efe481921)
+## v2.0.5 - 4/17/25
+- Fixed help page default theming and changed text on it
 
-## v2.2.5 - 5/13/25
-The EmulatorJS loading screen is now the same as the background color from the theme.
+## v2.0.4 - 4/15/25
+- (retroarch) Updated some theming
 
-## v2.2.4 - 5/12/25
-Added some cool animations to the emulatorjs page, the emulatorjs ui matches with the chosen theme in game.
+## v2.0.3 - 4/14/25
+- (retroarch) Changed some theming, rearranged some buttons
+- (retroarch) Centered the game canvas (the screen) because it was slightly to the right for whatever reason
 
-## v2.2.3 - 5/11/25
-Changed some UI in the emulatorjs page, everything uses local files now.
-
-## v2.2.2 - 4/30/25
-Completly got rid of the old Google site from the help page because it was really bad. 🦐
-
-## v2.2.1 - 4/24/25
-I removed the animations in the last update, but now I added better ones.
-
-## v2.2.0 - 4/18/25
-Changed the EmulatorJS page to look similar to the Retroarch one.
-
-## v2.1.5 - 4/17/25
-Fixed help page default theming and changed text on it.
-
-## v2.1.4 - 4/15/25
-(retroarch) Updated some theming.
-
-## v2.1.3 - 4/14/25
-(retroarch) Changed some theming, rearranged some buttons.
-
-## v2.1.2 - 4/14/25
-(retroarch) Centered the game canvas (the screen) because it was slightly to the right for whatever reason.
-
-## v2.1.1 - 4/12/25
-(EJS) Did the same thing to the EmulatorJS page.
-
-## v2.1.0 - 4/12/25
-(retroarch) Significantly reduced file size from 43 KB to just 10 KB. This due to the fact that I used jsDelivr instead of putting everything in 1 HTML file, which means the page won't take 76 years to load. 
-
-## v2.0.4 - 4/12/25
-(retroarch) Removed the ugly ?core=autodetect in the URL.
-
-## v2.0.3 - 4/12/25
-(retroarch) Made the top bar transparent so it doesn't conflict with other elements.
-
-## v2.0.2 - 4/11/25
-(retroarch) Changed font sizes.
+## v2.0.2 - 4/12/25
+- (retroarch) Significantly reduced file size from 43 KB to just 10 KB. This due to the fact that I used jsDelivr instead of putting everything in 1 HTML file, which means the page won't take 76 years to load
+- (EJS) Also reduced file size
+- (retroarch) Removed the ugly ?core=autodetect in the URL
+- (retroarch) Made the top bar transparent so it doesn't conflict with other elements
 
 ## v2.0.1 - 4/11/25
-(retroarch) Made it so colors are more consistent, made the center box bigger.
+- (retroarch) Changed font sizes
+- (retroarch) Made it so colors are more consistent, made the center box bigger
 
 ## v2.0.0 - 4/9/25
-ADDED NEW EMULATOR!!! It has really good performance for DS especially on lower end devices. I will add bug fixes/patches soon.
-
-## v1.3.2 - 4/5/25
-Removed PSP from the console list as it was either slow when it worked or completely broken. I will readd it once it either updates to fix it or I figure out how to get it to work.
+- ADDED NEW EMULATOR!!! It has really good performance for DS especially on lower end devices. I will add bug fixes/patches soon
 
 ## v1.3.1 - 4/5/25
-Fixed new theme issues and removed unnecessary code. 😼 
+- Removed PSP from the console list as it was either slow when it worked or completely broken. I will readd it once it either updates to fix it or I figure out how to get it to work
+- Fixed new theme issues and removed unnecessary code. 😼
 
 ## v1.3.0 - 4/4/25
-THERE ARE NOW 14 THEMES TO CHOOSE FROM!!!! Added colors in between each other, meaning double the colors: +2 more, black/white and beige. 🐴 
-
-## v1.2.4 - 4/3/25
-Changed text on the "help" page.
+- THERE ARE NOW 14 THEMES TO CHOOSE FROM!!!! Added colors in between each other, meaning double the colors: +2 more, black/white and beige. 🐴
 
 ## v1.2.3 - 4/3/25
-Centered a question mark on a button and removed unnecessary code.
+- Changed text on the "help" page
+- Centered a question mark on a button and removed unnecessary code
 
 ## v1.2.2 - 4/2/25
-Removed all the versions from the dropdown other than latest, stable, and nightly. 
+- Removed all the versions from the dropdown other than latest, stable, and nightly
 
 ## v1.2.1 - 4/1/25
-Fixed CSS bugs and changed the emulator page to use the same CSS as the rest of the site. 🐸 
+- Fixed CSS bugs and changed the emulator page to use the same CSS as the rest of the site. 🐸
 
 ## v1.2.0 - 3/31/25
-14 new systems added:  
-- Arcade (FinalBurn Neo)  
-- Panasonic 3DO  
-- ColecoVision  
-- NEC TurboGrafx 16  
-- SNK NeoGeo Pocket  
-- Bandai WonderSwan  
-- Commodore PET  
-- Commodore VIC20  
-- Commodore Amiga  
-- Commodore 64  
-- Commodore 128  
-- Commodore P/4  
-- NEC PC-FX  
-- MAME 2003
+- 14 new systems added:
+  - Arcade (FinalBurn Neo)
+  - Panasonic 3DO
+  - ColecoVision
+  - NEC TurboGrafx 16
+  - SNK NeoGeo Pocket
+  - Bandai WonderSwan
+  - Commodore PET
+  - Commodore VIC20
+  - Commodore Amiga
+  - Commodore 64
+  - Commodore 128
+  - Commodore P/4
+  - NEC PC-FX
+  - MAME 2003
 
 ## v1.1.2 - 3/29/25
-fixed more color bugs.
+- fixed more color bugs
 
 ## v1.1.1 - 3/27/25
-bug fixes; changed default/blue theme to be more consistent with the others.
+- bug fixes; changed default/blue theme to be more consistent with the others
 
 ## v1.1.0 - 3/26/25
-THERE ARE NOW 6 COLORS OF THE RAINBOW TO CHOOSE FROM AS THEMES!!! https://joetemulator.rf.gd/index 
+- THERE ARE NOW 6 COLORS OF THE RAINBOW TO CHOOSE FROM AS THEMES!!! https://joetemulator.rf.gd/index
 
 ## v1.0.0 - 3/20/25
-Release
+- Release
