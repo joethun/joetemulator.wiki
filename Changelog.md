@@ -1,6 +1,7 @@
 ### v2.4.1 - 7/4/25
 - Changed some theming on the Retroarch page
 - Changed order of some of the systems at the bottom of the EmulatorJS system chooser
+- Changed "Panel" text on the custom theme menu to "Panel/Button"
 
 ## v2.4.0 - 7/3/25
 - I said I added 14 systems a while ago, but 12 of them didn't work. Now they do!!! (at least they should)
