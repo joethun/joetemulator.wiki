@@ -5,6 +5,8 @@
 ## v2.4.0 - 7/3/25
 - I said I added 14 systems a while ago, but 12 of them didn't work. Now they do!!! (at least they should)
 - You can now **quick save state** to the browser (meaning no downloading files) on the EmulatorJS page by pressing - for save and = for load
+![Screenshot_20250703_031313](https://github.com/user-attachments/assets/9e4863aa-42fa-427e-99de-4522c74ca38c)
+
 - Changed text on the help page for 27th time and organized JS and CSS files into folders
 
 ### v2.3.2 - 7/2/25
@@ -36,9 +38,15 @@
 
 ### v2.2.1 - 5/14/25
 - Made some UI improvements to the Custom theme menu
+![new](https://github.com/user-attachments/assets/18499f7c-745c-4faa-a0d8-47423fb20319)
+
 
 ## v2.2.0 - 5/13/25
 - CUSTOM THEMES! YOU CAN CHOOSE ANY COLOR OF THE IMAGINATION TO USE FOR THEMES!!!!!! Also I fixed the bright yellow theme being inconsistent on different pages
+![example](https://github.com/user-attachments/assets/d10afa0b-6b0d-43f6-ae43-c3d63e52ed5b)
+Custom theme menu: 
+![image](https://github.com/user-attachments/assets/a3e25f41-45c3-4c90-aaeb-623337c5bd61)
+
 - The EmulatorJS loading screen is now the same as the background color from the theme
 
 ### v2.1.4 - 5/12/25
@@ -51,10 +59,10 @@
 - Completly got rid of the old Google site from the help page because it was really bad. 🦐
 
 ### v2.1.1 - 4/24/25
-- I removed the Retroarch animations in the last update, but now I added better ones
+- I removed the Retroarch animations in the last update, now I added better ones
 
 ## v2.1.0- 4/18/25
-- Changed the EmulatorJS page to look similar to the Retroarch one
+- Changed the EmulatorJS page to look similar to the Retroarch one (also removed latest and nightly because they're unneeded)
 
 ### v2.0.5 - 4/17/25
 - Fixed help page default theming and changed text on it
