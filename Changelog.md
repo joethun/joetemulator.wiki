@@ -145,3 +145,4 @@ Custom theme menu:
 
 # v1.0.0 - 3/20/25
 - Release
+- Migration from Google Sites, changed color of the emulator to match the new site's menus
