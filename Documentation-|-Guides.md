@@ -4,7 +4,7 @@
 
 1. Get your game ROM. Extract the ZIP, and make sure there are multiple tracks/.bin files inside. 
  
-2. Get the BIOS file, and name it "bios_CD_U" (replace the "U" with either "E" for Europe or "J" for Japan depending on the ROM's region. 
+2. Get the BIOS file, and name it "bios_CD_U" (replace the "U" with either "E" for Europe or "J" for Japan depending on the ROM's region). 
  
 **VERY IMPORTANT STEP!** ⬇
  
