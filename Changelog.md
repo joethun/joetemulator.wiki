@@ -2,7 +2,7 @@ If you notice a change from an update hasn't applied for you, either you need to
 
 ***
 
-### v2.5.0 - 7/5/25
+## v2.5.0 - 7/5/25
 - EmulatorJS v4.2.3 (minor release). [Patch notes](https://github.com/EmulatorJS/EmulatorJS/releases/tag/v4.2.3)
 - Changed text on the help page again
 
