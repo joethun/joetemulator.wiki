@@ -1,6 +1,8 @@
 If you notice a change from an update hasn't applied for you, either you need to hit CTRL + SHIFT + R, or I have reverted the update to fix something.
 
 ***
+### 2.5.1 - 7/6/25
+- Re-added PSP, but don't expect good performance. You might be able to play some 2D games at a stable framerate.
 
 ## v2.5.0 - 7/5/25
 - EmulatorJS v4.2.3 (minor release). [Patch notes](https://github.com/EmulatorJS/EmulatorJS/releases/tag/v4.2.3)
