@@ -1,3 +1,7 @@
+If you notice a change from an update hasn't applied for you, either you need to hit CTRL + SHIFT + R, or I have reverted the update to fix something.
+
+***
+
 ### v2.4.2 - 7/5/25
 - EmulatorJS v4.2.3. [Patch notes](https://github.com/EmulatorJS/EmulatorJS/releases/tag/v4.2.3)
 
