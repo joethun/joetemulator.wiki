@@ -4,6 +4,7 @@ If you notice a change from an update hasn't applied for you, either you need to
 
 ### v2.4.2 - 7/5/25
 - EmulatorJS v4.2.3. [Patch notes](https://github.com/EmulatorJS/EmulatorJS/releases/tag/v4.2.3)
+- Changed text on the help page again
 
 ### v2.4.1 - 7/4/25
 - Changed some theming on the Retroarch page
