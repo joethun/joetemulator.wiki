@@ -4,6 +4,9 @@ If you notice a change from an update hasn't applied for you, either you need to
 
 ## v2.5.0 - 7/5/25
 - EmulatorJS v4.2.3 (minor release). [Patch notes](https://github.com/EmulatorJS/EmulatorJS/releases/tag/v4.2.3)
+- Added DOSBOX emulator, so you can now play DOS games.
+Screenshot of Doom 2 running: 
+![Doom 2 using DOSBOX core](https://github.com/user-attachments/assets/590101b2-c323-4d62-a76f-0553ef3d73e1)
 - Changed text on the help page again
 
 ### v2.4.1 - 7/4/25
