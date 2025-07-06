@@ -3,7 +3,7 @@ If you notice a change from an update hasn't applied for you, either you need to
 ***
 
 ### v2.4.2 - 7/5/25
-- EmulatorJS v4.2.3. [Patch notes](https://github.com/EmulatorJS/EmulatorJS/releases/tag/v4.2.3)
+- EmulatorJS v4.2.3 (bug fix release). [Patch notes](https://github.com/EmulatorJS/EmulatorJS/releases/tag/v4.2.3)
 - Changed text on the help page again
 
 ### v2.4.1 - 7/4/25
@@ -28,7 +28,7 @@ If you notice a change from an update hasn't applied for you, either you need to
 - Fixed Retroarch box being down and to the right of the center of the page
 
 ## v2.3.0 - 6/14/25
-- EmulatorJS v4.2.2. [Patch notes](https://github.com/EmulatorJS/EmulatorJS/releases/tag/v4.2.2)
+- EmulatorJS v4.2.2 (major release). [Patch notes](https://github.com/EmulatorJS/EmulatorJS/releases/tag/v4.2.2)
 - Made it so your save states stay in the browser instead of you downloading them for the EmulatorJS page
 
 ### v2.2.5 - 6/5/25
