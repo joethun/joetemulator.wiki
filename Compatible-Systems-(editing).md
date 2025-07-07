@@ -41,7 +41,9 @@
 * 3DO
 
 # Arcade 
-### (It's not outright spelled out to you what systems are available, but I searched through the Github for the arcade cores to find these)
+## There's not an official list of supported systems, so I searched through the Github for the arcade cores to find these
+
+### _For the FBNeo core:_
 
 * Capcom CPS-1, CPS-2, CPS-3
 * Cave
@@ -62,3 +64,9 @@
 * Super Kaneko Nova System
 * Toaplan 1 & 2
 * Taito (F2, F3, X, Z and others)
+
+### _For the M.a.m.e (Plus) core:_
+
+ There are WAY too many on this list, so you can view the whole thing [here](https://buildbot.libretro.com/compatibility_lists/cores/mame2003-plus/mame2003-plus.html)
+
+**KEEP IN MIND THAT THIS _COULD_ BE WRONG!**
