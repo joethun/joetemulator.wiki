@@ -41,7 +41,8 @@
 * 3DO
 
 # Arcade 
-## There's not an official list of supported systems, so I searched through the Github for the arcade cores to find these
+
+**There's not an official list of supported systems, so I searched through the Github for the arcade cores to find these**
 
 ### _For the FBNeo core:_
 
