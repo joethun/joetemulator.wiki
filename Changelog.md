@@ -4,6 +4,7 @@ If you notice a change from an update hasn't applied for you, either you need to
 ### v2.5.2 - 7/7/25
 - Changed "joe t web emulator" to "joe  t emulator" so it's more consistent with the URL and other things.
 - Changed/removed buttons on the Retroarch page
+- Fixed changes not applying on the Retroarch page
 
 ### v2.5.1 - 7/6/25
 - Re-added PSP, but don't expect good performance. You _might_ be able to play some 2D games at most.
