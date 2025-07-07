@@ -1,12 +1,13 @@
 If you notice a change from an update hasn't applied for you, either you need to hit CTRL + SHIFT + R*, or I have reverted the update to fix something.
  
-*On the Retroarch page, you might need to go into the Dev Tools, right click on the refresh button, and empty the page's cache and hard reset
+*On the Retroarch page, you might need to go into the Dev Tools, right click on the refresh button, and empty the page's cache and hard reset.
 
 ***
 ### v2.5.2 - 7/7/25
 - Changed "joe t web emulator" to "joe  t emulator" so it's more consistent with the URL and other things.
-- Changed/removed buttons on the Retroarch page
-- Fixed changes not applying on the Retroarch page
+- Changed/removed buttons on the Retroarch page.
+- Fixed changes not applying on the Retroarch page.
+- Removed cloud upload buttons on the Retroarch page, as all 3 didn't work.
 
 ### v2.5.1 - 7/6/25
 - Re-added PSP, but don't expect good performance. You _might_ be able to play some 2D games at most.
