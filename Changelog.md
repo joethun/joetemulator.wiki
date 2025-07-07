@@ -104,7 +104,7 @@ Custom theme menu:
 - (retroarch) Made it so colors are more consistent, made the center box bigger
 
 # v2.0.0 - 4/9/25
-- **ADDED WEBRETRO EMULATOR!!** I will add bug fixes/patches soon.
+- **ADDED WEBRETRO EMULATOR!! (to replace the old retroarch page)** I will add bug fixes/patches soon.
 
 ### v1.3.1 - 4/5/25
 - Removed PSP from the console list as it was either slow when it worked or completely broken. I will readd it once it either updates to fix it or I figure out how to get it to work
