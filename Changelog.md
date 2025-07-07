@@ -1,6 +1,10 @@
 If you notice a change from an update hasn't applied for you, either you need to hit CTRL + SHIFT + R, or I have reverted the update to fix something.
 
 ***
+### v2.5.2 - 7/7/25
+- Changed "joe t web emulator" to "joe  t emulator" so it's more consistent with the URL and other things.
+- Changed/removed buttons on the Retroarch page
+
 ### v2.5.1 - 7/6/25
 - Re-added PSP, but don't expect good performance. You _might_ be able to play some 2D games at most.
 
@@ -9,7 +13,7 @@ If you notice a change from an update hasn't applied for you, either you need to
 - Added DOSBox core, so you can now play DOS games.
 Screenshot of Doom 2 running: 
 ![Doom 2 using DOSBox core](https://github.com/user-attachments/assets/590101b2-c323-4d62-a76f-0553ef3d73e1)
-- Changed text on the help page again
+- Changed text on the help page again.
 
 ### v2.4.1 - 7/4/25
 - Changed some theming on the Retroarch page
