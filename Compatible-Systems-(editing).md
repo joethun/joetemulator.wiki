@@ -65,7 +65,7 @@
 * Toaplan 1 & 2
 * Taito (F2, F3, X, Z and others)
 
-### _For the M.a.m.e (Plus) core:_
+### _For the M.A.M.E (Plus) core:_
 
  There are WAY too many on this list, so you can view the whole thing [here](https://buildbot.libretro.com/compatibility_lists/cores/mame2003-plus/mame2003-plus.html)
 
