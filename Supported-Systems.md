@@ -142,4 +142,4 @@
 
 ***
 
-These are all the systems supported by **[EmulatorJS](https://joetemulator.rf.gd/emulatorjs)**. Nintendo, Sega, and Atari are pretty much the only ones that work for **[Webretro (Retroarch)](https://joetemulator.rf.gd/retroarch)**
+These are all the systems compatible with **[EmulatorJS](https://joetemulator.rf.gd/emulatorjs)**. Nintendo, Sega, and Atari are pretty much the only ones that work for **[Webretro (Retroarch)](https://joetemulator.rf.gd/retroarch)**
