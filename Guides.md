@@ -1,5 +1,3 @@
-# Guides:
-
 ## SegaCD
 
 1. Get your game ROM. Extract the ZIP, and make sure there are multiple tracks/.bin files inside. 
