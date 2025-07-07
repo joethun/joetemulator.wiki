@@ -1,0 +1,64 @@
+# Nintendo
+
+* Game Boy Advance
+
+* Game Boy Color
+
+* Virtual Boy
+
+* Game Boy
+
+* SNES
+
+* NES
+
+* N64
+
+* DS
+
+# Sega
+
+* Genesis/Mega Drive
+
+* Master System
+
+* Game Gear
+
+* Saturn
+
+* 32X
+
+* CD
+
+# Playstation:
+
+* PS1
+
+* PSP
+
+# Panasonic
+
+* 3DO
+
+# Arcade 
+### (It's not outright spelled out to you what systems are available, but I searched through the Github for the arcade cores to find these)
+
+* Capcom CPS-1, CPS-2, CPS-3
+* Cave
+* Data East (DEC-0, DEC-8, Cassette System, DECO IC16 and DECO-32)
+* Galaxian-based hardware
+* Irem (M62, M63, M72, M90, M92 and M107)
+* Jaleco MegaSystem 32
+* Kaneko 16
+* Konami various systems
+* Namco (Mappy, System 86, System 1 & 2, NA-1, NA-2)
+* Neo-Geo
+* NMK16
+* Pacman-based hardware
+* PGM
+* Psikyo (68EC020 and SH-2 based)
+* Sega (System 1, 16, 18, 32, X-Board and Y-Board)
+* Seta-Sammy-Visco (SSV)
+* Super Kaneko Nova System
+* Toaplan 1 & 2
+* Taito (F2, F3, X, Z and others)
