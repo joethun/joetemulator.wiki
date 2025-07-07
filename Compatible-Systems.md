@@ -139,3 +139,7 @@
 # Bandai
 
 - Wonderswan
+
+***
+
+These are all the systems supported by **[EmulatorJS](https://joetemulator.rf.gd/emulatorjs)**. Sega and Nintendo are pretty much the only ones that work for **[Webretro (Retroarch)](https://joetemulator.rf.gd/retroarch)**
