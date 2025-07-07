@@ -34,7 +34,9 @@
 
 * PS1
 
-* PSP
+* PSP*
+
+*I wouldn't recommend you use this, it's VERY slow. 
 
 # Atari
 
@@ -43,7 +45,9 @@
 - 5200
 
 - 7800
+
 - Lynx
+
 - Jaguar
 
 # Panasonic
@@ -57,23 +61,41 @@
 ### _For the FBNeo core:_
 
 * Capcom CPS-1, CPS-2, CPS-3
+
 * Cave
+
 * Data East (DEC-0, DEC-8, Cassette System, DECO IC16 and DECO-32)
+
 * Galaxian-based hardware
+
 * Irem (M62, M63, M72, M90, M92 and M107)
+
 * Jaleco MegaSystem 32
+
 * Kaneko 16
+
 * Konami various systems
+
 * Namco (Mappy, System 86, System 1 & 2, NA-1, NA-2)
+
 * Neo-Geo
+
 * NMK16
+
 * Pacman-based hardware
+
 * PGM
+
 * Psikyo (68EC020 and SH-2 based)
+
 * Sega (System 1, 16, 18, 32, X-Board and Y-Board)
+
 * Seta-Sammy-Visco (SSV)
+
 * Super Kaneko Nova System
+
 * Toaplan 1 & 2
+
 * Taito (F2, F3, X, Z and others)
 
 ### _For the M.A.M.E (Plus) core:_
@@ -82,11 +104,40 @@
 
 **KEEP IN MIND THAT THIS _COULD_ BE WRONG!**
 
+# Microsoft
+
+- MS-DOS
+
 # Commodore
 
 - PET
+
 - VIC20
+
 - Amiga
+
 - 64
+
 - 128
+
 - P/4
+
+# Coleco
+
+- ColecoVision
+
+# NEC
+
+- TurboGrafx-16
+
+- PC-FX
+
+# SNK
+
+- Neo-Geo Pocket
+
+# Bandai
+
+- Wonderswan
+
+These are all the systems supported by **[EmulatorJS](https://joetemulator.rf.gd/emulatorjs)**. Sega and Nintendo are pretty much the only ones that work for **[Retroarch](https://joetemulator.rf.gd/retroarch)**
