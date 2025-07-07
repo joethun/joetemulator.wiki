@@ -54,6 +54,10 @@
 
 * 3DO
 
+# Microsoft
+
+- MS-DOS
+
 # Arcade 
 
 **There's not an official list of supported systems, so I searched through the Github for the arcade cores to find these**
@@ -103,10 +107,6 @@
  There are WAY too many on this list, so you can view the whole thing [here](https://buildbot.libretro.com/compatibility_lists/cores/mame2003-plus/mame2003-plus.html)
 
 **KEEP IN MIND THAT THIS _COULD_ BE WRONG!**
-
-# Microsoft
-
-- MS-DOS
 
 # Commodore
 
