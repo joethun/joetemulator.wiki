@@ -1,6 +1,6 @@
 If you notice a change from an update hasn't applied for you, either you need to hit CTRL + SHIFT + R*, or I have reverted the update to fix something.
  
-*On the Retroarch page, you might need to go into the Dev Tools and right click on the refresh button and empty the page's cache and hard reset
+*On the Retroarch page, you might need to go into the Dev Tools, right click on the refresh button, and empty the page's cache and hard reset
 
 ***
 ### v2.5.2 - 7/7/25
