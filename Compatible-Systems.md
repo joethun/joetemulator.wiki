@@ -36,6 +36,16 @@
 
 * PSP
 
+# Atari
+
+- 2600
+
+- 5200
+
+- 7800
+- Lynx
+- Jaguar
+
 # Panasonic
 
 * 3DO
@@ -71,3 +81,12 @@
  There are WAY too many on this list, so you can view the whole thing [here](https://buildbot.libretro.com/compatibility_lists/cores/mame2003-plus/mame2003-plus.html)
 
 **KEEP IN MIND THAT THIS _COULD_ BE WRONG!**
+
+# Commodore
+
+- PET
+- VIC20
+- Amiga
+- 64
+- 128
+- P/4
