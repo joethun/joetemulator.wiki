@@ -104,7 +104,9 @@
 
 ## _For the M.A.M.E (Plus) Core_
 
- There are WAY too many on this list, so you can view the whole thing [here](https://buildbot.libretro.com/compatibility_lists/cores/mame2003-plus/mame2003-plus.html)
+ There are WAY too many on this list*, so you can view the whole thing [here](https://buildbot.libretro.com/compatibility_lists/cores/mame2003-plus/mame2003-plus.html)
+
+*List is of every supported game and not a list of compatable systems.
 
 **KEEP IN MIND THAT THIS _COULD_ BE WRONG!**
 
