@@ -122,15 +122,17 @@
 
 # Others
 
-Microsoft DOS
+There's only 1 system from each of these companies so they are grouped here.
 
-Panasonic 3DO
+* Microsoft DOS
 
-SNK Neo-Geo Pocket
+* Panasonic 3DO
 
-ColecoVision
+* SNK Neo-Geo Pocket
 
-Bandai Wonderswan
+* ColecoVision
+
+* Bandai Wonderswan
 
 ***
 
