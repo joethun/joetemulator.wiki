@@ -122,7 +122,7 @@
 
 # Others
 
-There's only 1 system from each of these companies so they are grouped here.
+**There's only 1 system from each of these companies so they are grouped here.**
 
 * Microsoft DOS
 
