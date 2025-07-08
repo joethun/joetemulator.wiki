@@ -50,14 +50,6 @@
 
 - Jaguar
 
-# Panasonic
-
-* 3DO
-
-# Microsoft
-
-- MS-DOS
-
 # Arcade 
 
 **There's not an official list of supported systems, so I searched through the Github for the arcade cores to find these**
@@ -104,7 +96,7 @@
 
 ## _For the M.A.M.E (Plus) Core_
 
- There are WAY too many on this list*, so you can view the whole thing [here](https://buildbot.libretro.com/compatibility_lists/cores/mame2003-plus/mame2003-plus.html)
+*  There are WAY too many on this list*, so you can view the whole thing [here](https://buildbot.libretro.com/compatibility_lists/cores/mame2003-plus/mame2003-plus.html)
 
 *List is of every supported game and not a list of compatable systems.
 
@@ -122,23 +114,23 @@
 
 - P/4
 
-# Coleco
-
-- ColecoVision
-
 # NEC
 
 - TurboGrafx-16
 
 - PC-FX
 
-# SNK
+# Others
 
-- Neo-Geo Pocket
+Microsoft DOS
 
-# Bandai
+Panasonic 3DO
 
-- Wonderswan
+SNK Neo-Geo Pocket
+
+ColecoVision
+
+Bandai Wonderswan
 
 ***
 
