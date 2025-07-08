@@ -125,7 +125,7 @@ Custom theme menu:
 - Removed all the versions from the dropdown other than latest, stable, and nightly
 
 ### v1.2.1 - 4/1/25
-- Fixed CSS bugs and changed the emulator page to use the same CSS as the rest of the site. 🐸
+- Fixed CSS bugs and changed the EmulatorJS page to use the same CSS as the rest of the site. 🐸
 
 ## v1.2.0 - 3/31/25
 - 14 new systems added:
