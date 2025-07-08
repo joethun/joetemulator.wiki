@@ -30,7 +30,7 @@
 
 * CD
 
-# Playstation:
+# Playstation
 
 * PS1
 
