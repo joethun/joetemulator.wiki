@@ -6,7 +6,7 @@ If you notice a change from an update hasn't applied for you, either you need to
 ### v2.5.2 - 7/7/25
 - Changed "joe t web emulator" to "joe  t emulator" so it's more consistent with the URL and other things.
 - Changed/removed buttons on the Retroarch page.
-- Fixed changes not applying on the Retroarch page.
+- Fixed updates not applying on the Retroarch page.
 - Removed cloud upload buttons on the Retroarch page, as all 3 didn't work.
 
 ### v2.5.1 - 7/6/25
