@@ -108,8 +108,6 @@
 
 *List is of every supported game and not a list of compatable systems.
 
-**KEEP IN MIND THAT THIS _COULD_ BE WRONG!**
-
 # Commodore
 
 - PET
