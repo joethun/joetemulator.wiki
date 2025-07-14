@@ -4,8 +4,7 @@ If you notice a change from an update hasn't applied for you, either you need to
 
 ***
 ### v2.5.3 - 7/13/25
-- Sega Genesis, Master System, 32x, and Game Gear all automatically load based on their file extension (So you won't have to choose the system) I might add more systems to that list at some point.
-
+- Many systems automatically load based on their file extension (So you won't have to choose the system) 
 ### v2.5.2 - 7/7/25
 - Changed "joe t web emulator" to "joe  t emulator" so it's more consistent with the URL and other things.
 - Changed/removed buttons on the Retroarch page.
