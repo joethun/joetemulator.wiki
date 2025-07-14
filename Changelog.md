@@ -3,6 +3,9 @@ If you notice a change from an update hasn't applied for you, either you need to
 *On the Retroarch page, you might need to go into the Dev Tools, right click on the refresh button, and empty the page's cache and hard reset.
 
 ***
+### v2.5.3 - 7/13/25
+- Sega Genesis, Master System, 32x, and Game Gear all automatically load based on their file extension (So you won't have to choose the system)
+
 ### v2.5.2 - 7/7/25
 - Changed "joe t web emulator" to "joe  t emulator" so it's more consistent with the URL and other things.
 - Changed/removed buttons on the Retroarch page.
