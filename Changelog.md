@@ -7,7 +7,7 @@ If you notice a change from an update hasn't applied for you, either you need to
 - Finally [forked EmulatorJS](https://github.com/joethun/joetemulatorjs)
 - Optimized files 
 - Made internal improvements to the theme system **(You might need to hard refresh every page and choose your theme again)**
-- Changed the emulator's settings menu
+- Changed the EmulatorJS settings menu
 
 ### v2.5.3 - 7/13/25
 - Many systems automatically load based on their file extension (So you won't have to choose the system) 
