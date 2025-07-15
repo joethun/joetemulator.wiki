@@ -3,8 +3,9 @@ If you notice a change from an update hasn't applied for you, either you need to
 *On the Retroarch page, you might need to go into the Dev Tools, right click on the refresh button, and empty the page's cache and hard reset.
 
 ***
-## v2.6.0 - 7/14/25
-- Finally [forked EmulatorJS](https://github.com/joethun/joetemulatorjs) 
+## v2.6.0 - 7/15/25
+- Finally [forked EmulatorJS](https://github.com/joethun/joetemulatorjs)
+- Minified and optimized files **(Theming system was changed so you will need to hard refresh every page and choose your theme again)**
 - Changed the emulator's settings menu
 
 ### v2.5.3 - 7/13/25
