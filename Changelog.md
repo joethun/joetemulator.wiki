@@ -5,7 +5,7 @@ If you notice a change from an update hasn't applied for you, either you need to
 ***
 ## v2.6.0 - 7/15/25
 - Finally [forked EmulatorJS](https://github.com/joethun/joetemulatorjs)
-- Optimized files **(Theming system was changed so you will need to hard refresh every page and choose your theme again)**
+- Minified and optimized files **(Theming system was changed so you will need to hard refresh every page and choose your theme again)**
 - Changed the emulator's settings menu
 
 ### v2.5.3 - 7/13/25
