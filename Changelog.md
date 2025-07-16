@@ -4,7 +4,7 @@ If you notice a change from an update hasn't applied for you, either you need to
 
 ***
 ## v2.6.0 - 7/15/25
-### ADDED FLASH PLAYER!!! 
+##### ADDED FLASH PLAYER!!! 
 It's not included on the top menu bar, as my site's mainly for retro systems. It **can be found on the help page** as "Flash Player"
 - Finally [forked EmulatorJS](https://github.com/joethun/joetemulatorjs)
 - Optimized files 
