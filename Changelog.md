@@ -4,7 +4,7 @@ If you notice a change from an update hasn't applied for you, either you need to
 
 ***
 ### v2.6.1 - 7/18/25
-- Changed browser save state buttons to F1 and F2 (On chromebook pressing the Search/Launcher key turns the top row into 'F' keys).
+- Changed browser save state buttons to F1 and F2 (On Chromebook, pressing the Search/Launcher key turns the top row into 'F' keys).
 - Optimized JavaScript files.
 
 ## v2.6.0 - 7/15/25
