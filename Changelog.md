@@ -1,6 +1,10 @@
-If you notice a change from an update hasn't applied for you, either you need to hit CTRL + SHIFT + R*, or I have reverted the update to fix something.
+If you notice a change from an update hasn't applied for you, either you need to hit CTRL + SHIFT + R, or I have reverted the update to fix something.
  
-*On the Retroarch page, you might need to go into the Dev Tools, right click on the refresh button, and empty the page's cache and hard reset.
+If that doesn't work, go to the cookie manager for your browser and delete the cookies for joetemulator.rf.gd. 
+
+[Firefox](about:preferences#privacy), scroll down to "Cookies and Site Data" and click "Manage Data"
+
+[Brave](brave://settings/content/all)
 
 ***
 ### v2.6.2 - 7/25/25
