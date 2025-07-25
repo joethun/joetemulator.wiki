@@ -3,6 +3,9 @@ If you notice a change from an update hasn't applied for you, either you need to
 *On the Retroarch page, you might need to go into the Dev Tools, right click on the refresh button, and empty the page's cache and hard reset.
 
 ***
+### v2.6.2 - 7/25/25
+- Fixed custom themes not working
+
 ### v2.6.1 - 7/18/25
 - Changed browser save state buttons to F1 and F2 (On Chromebook, pressing the Search/Launcher key turns the top row into 'F' keys).
 - Optimized JavaScript files.
