@@ -5,6 +5,7 @@ If you notice a change from an update hasn't applied for you, either you need to
 ***
 ### v2.6.2 - 7/25/25
 - Fixed custom themes not working
+  - Fixed default themes not working after this change
 
 ### v2.6.1 - 7/18/25
 - Changed browser save state buttons to F1 and F2 (On Chromebook, pressing the Search/Launcher key turns the top row into 'F' keys).
