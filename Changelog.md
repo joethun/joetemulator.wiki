@@ -2,13 +2,15 @@ If you notice a change from an update hasn't applied for you, either you need to
 
 If that doesn't work, go to the cookie manager for your browser and delete the cookies for joetemulator.rf.gd. Here are links for them if you don't know where they are:
 
-- Firefox: **about:preferences#privacy**, scroll down to "Cookies and Site Data" and click "Manage Data"
+`- Firefox: about:preferences#privacy, scroll down to "Cookies and Site Data" and click "Manage Data"`
 
-- Brave: **brave://settings/content/all**
+`- Brave: brave://settings/content/all`
 
-- Chrome: **chrome://settings/content/all?search=cookies**
+`- Chrome: chrome://settings/content/all?search=cookies`
 
-- Edge: **edge://settings/content/cookies/siteData**
+`- Edge: edge://settings/content/cookies/siteData`
+
+![icon](https://github.com/user-attachments/assets/96ff53d9-1f50-4d33-82e4-11b383caaa29) **WARNING!!! THIS COULD DELETE YOUR SAVES!**
 
 ***
 ### v2.6.2 - 7/25/25
