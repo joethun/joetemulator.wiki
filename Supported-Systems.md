@@ -98,7 +98,7 @@
 
 *  There are WAY too many on this list*, so you can view the whole thing [here](https://buildbot.libretro.com/compatibility_lists/cores/mame2003-plus/mame2003-plus.html)
 
-*List is of every supported game and not a list of compatable systems.
+*List is of every supported game and not a list of compatable systems. Game names are also abbreviated.
 
 # Commodore
 
