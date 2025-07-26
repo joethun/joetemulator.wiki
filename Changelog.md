@@ -44,7 +44,7 @@ It's not included on the top menu bar, as my site's mainly for retro systems, bu
 
 ## v2.5.0 - 7/5/25
 - EmulatorJS v4.2.3 (minor release). [Patch notes](https://github.com/EmulatorJS/EmulatorJS/releases/tag/v4.2.3)
-- Added DOSBox core, so you can now play DOS games. (This was included the last EmulatorJS update, I just never added it)
+- Added DOSBox core, so you can now play DOS games.
 Screenshot of Doom 2 running: 
 ![Doom 2 using DOSBox core](https://github.com/user-attachments/assets/590101b2-c323-4d62-a76f-0553ef3d73e1)
 - Changed text on the help page again.
