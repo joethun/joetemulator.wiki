@@ -136,4 +136,4 @@
 
 ***
 
-These are all the systems compatible with **[EmulatorJS](https://joetemulator.rf.gd/emulatorjs)**. Nintendo, Sega, and Atari are pretty much the only ones that work for **[Webretro (Retroarch)](https://joetemulator.rf.gd/retroarch)**, due to me using the autodetect core. 
+These are all the systems compatible with **[EmulatorJS](https://github.com/EmulatorJS/EmulatorJS)**. Nintendo, Sega, and Atari are pretty much the only ones that work for **[Webretro (Retroarch)](https://github.com/BinBashBanana/webretro)**, due to me using the autodetect core. 
