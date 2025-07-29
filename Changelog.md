@@ -13,9 +13,12 @@ If that doesn't work, go to the cookie manager for your browser and delete the c
 ![icon](https://github.com/user-attachments/assets/96ff53d9-1f50-4d33-82e4-11b383caaa29) **WARNING!!! THIS COULD DELETE YOUR SAVES!**
 
 ***
+### v2.6.3 - 7/29/25
+- Changed version number in EmulatorJS to match the current one of the site.
+
 ### v2.6.2 - 7/25/25
-- Fixed custom themes not working
-  - Fixed default themes not working after this change
+- Fixed custom themes not working.
+  - Fixed default themes not working after this change.
 
 ### v2.6.1 - 7/18/25
 - Changed browser save state buttons to F1 and F2 (On Chromebook, pressing the Search/Launcher key turns the top row into 'F' keys).
