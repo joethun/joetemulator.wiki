@@ -14,7 +14,6 @@ If that doesn't work, go to the cookie manager for your browser and delete the c
 
 ***
 ### v2.6.4 - 8/12/25
-- Deleted the fork because I don't need it (There will still be modifications to EmulatorJS)
 - Added text to the help page
 
 ### v2.6.3 - 7/29/25
@@ -32,7 +31,6 @@ If that doesn't work, go to the cookie manager for your browser and delete the c
 **ADDED FLASH PLAYER!!!**
 It's not included on the top menu bar, as the site's mainly for retro systems, but it **can be found on the help page** as "Flash Player"
 
-- Finally [forked EmulatorJS](https://github.com/joethun/joetemulatorjs)
 - Optimized files 
 - Made internal improvements to the theme system **(You might need to hard refresh every page and choose your theme again)**
 - Changed the EmulatorJS settings menu
