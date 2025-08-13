@@ -26,7 +26,7 @@ If that doesn't work, go to the cookie manager for your browser and delete the c
 
 ## v2.6.0 - 7/15/25
 **ADDED FLASH PLAYER!!!**
-It's not included on the top menu bar, as my site's mainly for retro systems, but it **can be found on the help page** as "Flash Player"
+It's not included on the top menu bar, as the site's mainly for retro systems, but it **can be found on the help page** as "Flash Player"
 
 - Finally [forked EmulatorJS](https://github.com/joethun/joetemulatorjs)
 - Optimized files 
