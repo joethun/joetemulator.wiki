@@ -13,6 +13,9 @@ If that doesn't work, go to the cookie manager for your browser and delete the c
 ![icon](https://github.com/user-attachments/assets/96ff53d9-1f50-4d33-82e4-11b383caaa29) **WARNING!!! THIS COULD DELETE YOUR SAVES!**
 
 ***
+### v2.6.4 - 8/12/25
+- Deleted the fork because it was kinda useless
+
 ### v2.6.3 - 7/29/25
 - Changed version number in EmulatorJS to match the current one of the site.
 
