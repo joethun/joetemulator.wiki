@@ -13,6 +13,9 @@ If that doesn't work, go to the cookie manager for your browser and delete the c
 ![icon](https://github.com/user-attachments/assets/96ff53d9-1f50-4d33-82e4-11b383caaa29) **WARNING!!! THIS COULD DELETE YOUR SAVES!**
 
 ***
+### v2.6.6 - 8/24/25
+- Fixed "Atari" section not having a colon
+
 ### v2.6.5 - 8/15/25
 - Removed version number being the one of the website instead of EmulatorJS inside EmulatorJS (I would have to change it every time I make a patch)
 
