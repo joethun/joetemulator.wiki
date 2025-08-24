@@ -14,6 +14,7 @@ If that doesn't work, go to the cookie manager for your browser and delete the c
 
 ***
 ### v2.6.6 - 8/24/25
+- Removed saves (not save states) because they don't work 99% of the time
 - Fixed "Atari" section not having a colon
 
 ### v2.6.5 - 8/15/25
@@ -21,7 +22,7 @@ If that doesn't work, go to the cookie manager for your browser and delete the c
 
 ### v2.6.4 - 8/12/25
 - Added text to the help page
-- **Next release will have the EmulatorJS update that adds netplay and fixes saves (not save states)**
+- **Next release will have the EmulatorJS update that adds netplay**
 
 ### v2.6.3 - 7/29/25
 - Changed version number in EmulatorJS to match the current one of the site.
