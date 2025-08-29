@@ -13,7 +13,7 @@ If that doesn't work, go to the cookie manager for your browser and delete the c
 ![icon](https://github.com/user-attachments/assets/96ff53d9-1f50-4d33-82e4-11b383caaa29) **WARNING!!! THIS COULD DELETE YOUR SAVES!**
 
 ***
-## !ANNOUNCEMENT! - 8/29/25
+## ANNOUNCEMENT - 8/29/25
 - Next update will be:
 1.  v2.7.0: If EmulatorJS releases their next update before #2.
 2. v3.0.0: I redo the ENTIRE website. 
