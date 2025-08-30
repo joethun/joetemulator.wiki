@@ -13,6 +13,9 @@ If that doesn't work, go to the cookie manager for your browser and delete the c
 ![icon](https://github.com/user-attachments/assets/96ff53d9-1f50-4d33-82e4-11b383caaa29) **WARNING!!! THIS COULD DELETE YOUR SAVES!**
 
 ***
+### v2.6.7 - 8/30/25
+- Removed text that popped up when you had no state and tried to load specifically with F2
+
 ### v2.6.6 - 8/24/25
 - Removed saves (not save states) because they don't work 99% of the time
 - Fixed "Atari" section not having a colon
