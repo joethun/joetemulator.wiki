@@ -14,7 +14,7 @@ If that doesn't work, go to the cookie manager for your browser and delete the c
 
 ***
 ### v2.6.7 - 8/30/25
-- Removed text that popped up when you had no state and tried to load specifically with F2
+- Removed text that popped up when you had no save state and tried to load it specifically with F2
 - Removed "help" h1 at the top of the help page
 - Removed top padding from index page
 - **FINALLY FIXED THEME FLASHING ON THE HELP AND INDEX PAGES**
