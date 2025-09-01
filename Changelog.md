@@ -1,18 +1,3 @@
-If you notice a change from an update hasn't applied for you, either you need to hit CTRL + SHIFT + R, or I have reverted the update to fix something.
-
-If that doesn't work, go to the cookie manager for your browser and delete the cookies for joetemulator.rf.gd. Here are links for them if you don't know where they are:
-
-`- Firefox: about:preferences#privacy, scroll down to "Cookies and Site Data" and click "Manage Data"`
-
-`- Brave: brave://settings/content/all`
-
-`- Chrome: chrome://settings/content/all?search=cookies`
-
-`- Edge: edge://settings/content/cookies/siteData`
-
-![icon](https://github.com/user-attachments/assets/96ff53d9-1f50-4d33-82e4-11b383caaa29) **WARNING!!! THIS COULD DELETE YOUR SAVES!**
-
-***
 ### v2.6.7 - 8/30/25
 - Removed text that popped up when you had no save state and tried to load it specifically with F2
 - Removed "help" h1 at the top of the help page
