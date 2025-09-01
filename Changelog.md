@@ -9,7 +9,7 @@
 - Fixed "Atari" section not having a colon
 
 ### v2.6.5 - 8/15/25
-- Removed version number being the one of the website instead of EmulatorJS inside EmulatorJS (I would have to change it every time I make a patch)
+- Removed version number being the one of the website instead of EmulatorJS' (I would have to change it every time I make a patch)
 
 ### v2.6.4 - 8/12/25
 - Added text to the help page
