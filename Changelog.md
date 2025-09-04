@@ -1,6 +1,6 @@
 ### v2.6.8 - 9/3/25
 - Changed #f9f9f9 things to pure white
-- Changed the head of all the pages to be similar
+- Changed the head of all the pages' HTML to be similar
 
 ### v2.6.7 - 8/30/25
 - Removed text that popped up when you had no save state and tried to load it specifically with F2
