@@ -54,7 +54,7 @@
 
 **There's not an official list of supported systems, so I searched through the Github for the arcade cores to find these**
 
-## _For the FBNeo Core_
+## _FBNeo Core_
 
 * Capcom CPS-1, CPS-2, CPS-3
 
@@ -70,7 +70,7 @@
 
 * Kaneko 16
 
-* Konami various systems
+* Various Konami systems
 
 * Namco (Mappy, System 86, System 1 & 2, NA-1, NA-2)
 
@@ -94,7 +94,7 @@
 
 * Taito (F2, F3, X, Z and others)
 
-## _For the M.A.M.E (Plus) Core_
+## _M.A.M.E (Plus) Core_
 
 *  There are WAY too many on this list*, so you can view the whole thing [here](https://buildbot.libretro.com/compatibility_lists/cores/mame2003-plus/mame2003-plus.html)
 
