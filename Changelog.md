@@ -48,7 +48,7 @@ It's not included on the top menu bar, as the site's mainly for retro systems, b
 - Removed cloud upload buttons on the Retroarch page, as all 3 didn't work.
 
 ### v2.5.1 - 7/6/25
-- Re-added PSP, but don't expect good performance. You _might_ be able to play some 2D games at most.
+- Re-added PSP
 
 ## v2.5.0 - 7/5/25
 - EmulatorJS v4.2.3 (minor release). [Patch notes](https://github.com/EmulatorJS/EmulatorJS/releases/tag/v4.2.3)
