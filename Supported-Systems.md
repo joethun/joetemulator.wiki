@@ -50,9 +50,7 @@
 
 - Jaguar
 
-# Arcade 
-
-**There's not an official list of supported systems, so I searched through the Github for the arcade cores to find these**
+# Arcade
 
 ## _FBNeo Core_
 
