@@ -17,7 +17,6 @@
 
 ### v2.6.4 - 8/12/25
 - Added text to the help page
-- **Next release will have the EmulatorJS update that adds netplay**
 
 ### v2.6.3 - 7/29/25
 - Changed version number in EmulatorJS to match the current one of the site.
