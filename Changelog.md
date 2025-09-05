@@ -1,25 +1,19 @@
-### v2.6.8 - 9/3/25
+### v2.6.6 - 9/3/25
 - Changed #f9f9f9 things to pure white
 - Changed the head of all the pages' HTML to be similar
 
-### v2.6.7 - 8/30/25
+### v2.6.5 - 8/30/25
 - Removed text that popped up when you had no save state and tried to load it specifically with F2
 - Removed "help" h1 at the top of the help page
 - Removed top padding from index page
 - **FINALLY FIXED THEME FLASHING ON THE HELP AND INDEX PAGES**
 
-### v2.6.6 - 8/24/25
+### v2.6.4 - 8/24/25
 - Removed saves (not save states) because they don't work 99% of the time
 - Fixed "Atari" section not having a colon
 
-### v2.6.5 - 8/15/25
-- Removed version number being the one of the website instead of EmulatorJS' (I would have to change it every time I make a patch)
-
-### v2.6.4 - 8/12/25
+### v2.6.3 - 8/12/25
 - Added text to the help page
-
-### v2.6.3 - 7/29/25
-- Changed version number in EmulatorJS to match the current one of the site.
 
 ### v2.6.2 - 7/25/25
 - Fixed custom themes not working.
