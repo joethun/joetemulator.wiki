@@ -34,9 +34,7 @@
 
 * PS1
 
-* PSP*
-
-*I wouldn't recommend you use this, it's VERY slow. 
+* PSP
 
 # Atari
 
