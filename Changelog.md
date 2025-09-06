@@ -1,6 +1,7 @@
 ### v2.6.5 - 9/3/25
 - Changed #f9f9f9 things to pure white
 - Changed the head of all the pages' HTML to be similar
+- Changed default save state method to be download. This behavior can be changed in the settings. (You can still save/load from the browser with F1 and F2.) 
 
 ### v2.6.4 - 8/30/25
 - Removed text that popped up when you had no save state and tried to load it specifically with F2
