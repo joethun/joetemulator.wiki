@@ -1,3 +1,12 @@
+## v2.7.0 - 9/6/25
+- **COMPLETE REWRITE** of:
+1. Index/home page
+2. Help page
+3. EmulatorJS Javascript and CSS files
+4. Webretro page's (Retroarch) Javascript
+- Theme system was removed, as it was not very good. **IT _WILL_ RETURN SOON!!!**
+- Retroarch page is now known as "Webretro" (EmulatorJS is Retroarch too so it didn't really make sense)
+
 ### v2.6.5 - 9/3/25
 - Changed #f9f9f9 things to pure white
 - Changed the head of all the pages' HTML to be similar
@@ -7,7 +16,6 @@
 - Removed text that popped up when you had no save state and tried to load it specifically with F2
 - Removed "help" h1 at the top of the help page
 - Removed top padding from index page
-- **FINALLY FIXED THEME FLASHING ON THE HELP AND INDEX PAGES**
 
 ### v2.6.3 - 8/24/25
 - Removed saves (not save states) because they don't work 99% of the time
