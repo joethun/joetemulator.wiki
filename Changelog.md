@@ -1,5 +1,5 @@
 ## v2.7.0 - 9/6/25
-- **COMPLETE REWRITE** of:
+- **REWRITE** of:
 1. Index/home page
 2. Help page
 3. EmulatorJS Javascript and CSS files
