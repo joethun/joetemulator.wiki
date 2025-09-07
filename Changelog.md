@@ -7,6 +7,7 @@
 - Theme system was removed, as it was not very good. **IT _WILL_ RETURN SOON, AND BETTER THAN EVER!!!**
 - Retroarch page is now known as "Webretro" (EmulatorJS is Retroarch too so it didn't really make sense)
 - Smooth new animations for index and help pages
+- Fixed transparency effect not working on the Webretro page
 
 ### v2.6.5 - 9/3/25
 - Changed #f9f9f9 things to pure white
