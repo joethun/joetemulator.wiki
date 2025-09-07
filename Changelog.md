@@ -1,9 +1,9 @@
 ## v2.7.0 - 9/6/25
 - **REWRITE** of:
-1. Index/home page
-2. Help page
-3. EmulatorJS Javascript and CSS files
-4. Webretro page's (Retroarch) Javascript
+  - Index/home page
+  - Help page
+  - EmulatorJS Javascript and CSS files
+  - Webretro page's (Retroarch) Javascript
 - Theme system was removed, as it was not very good. **IT _WILL_ RETURN SOON, AND BETTER THAN EVER!!!**
 - Retroarch page is now known as "Webretro" (EmulatorJS is Retroarch too so it didn't really make sense)
 - Smooth new animations for index and help pages
