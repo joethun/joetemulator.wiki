@@ -1,5 +1,5 @@
 ### v2.7.1 - 9/8/25
-- Added the same fade animation that's on the buttons to the underlined text
+- Added the same fade animation that's on buttons to underlined text
 
 ## v2.7.0 - 9/6/25
 - **REWRITE** of:
