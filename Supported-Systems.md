@@ -118,7 +118,7 @@
 
 # Others
 
-**There's only 1 system from each of these companies so they are grouped here.**
+**Theres only 1 system from each of these companies so they are grouped here.**
 
 * Microsoft DOS
 
@@ -132,4 +132,4 @@
 
 ***
 
-These are all the systems compatible with **[EmulatorJS](https://github.com/EmulatorJS/EmulatorJS)**. Nintendo, Sega, and Atari are pretty much the only ones that work for **[Webretro (Retroarch)](https://github.com/BinBashBanana/webretro)**, due to me using the autodetect core. 
+These are all the systems compatible with **[EmulatorJS](https://github.com/EmulatorJS/EmulatorJS)**.
