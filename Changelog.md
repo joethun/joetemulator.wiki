@@ -1,3 +1,6 @@
+### v2.7.2 - 9/13/25
+- Changed some of the auto loading stuff for EmulatorJS
+
 ### v2.7.1 - 9/8/25
 - Added the same fade animation that's on buttons to underlined text
 
