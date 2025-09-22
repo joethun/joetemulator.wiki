@@ -1,3 +1,7 @@
+### v2.7.3 - 9/21/25
+- Updated the EmulatorJS page's CSS
+- Changed a p tag thing to span
+
 ### v2.7.2 - 9/13/25
 - Changed some of the auto loading stuff for EmulatorJS
 
