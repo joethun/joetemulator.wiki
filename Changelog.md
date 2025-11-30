@@ -1,1 +1,1 @@
-Nothing will be added here until the first actual release
+Nothing will be added here until the first actual release. Until then, go to [the branch's commits](https://github.com/joethun/joetemulator/commits/joetemulator).
