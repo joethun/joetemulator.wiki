@@ -1,3 +1,19 @@
+# v3.0.0 - 4/5/26
+There is probably not a single thing that is shared between v2.7.3 and v3.0.0 other than the EmulatorJS build. This update began development on November 16th, 2025. 
+- Library management system instead of having to upload a game every time you reload the page
+- No longer has useless home and help pages
+- Auto-cover arts
+- Auto-save states
+- Import and export save states
+- Much better UI
+- No longer supports Webretro or Ruffle
+
+New:
+<img alt="image" src="https://github.com/user-attachments/assets/be11ca00-2da3-4945-95d2-329eb5bf79af" />
+
+Old:
+![old](https://github.com/user-attachments/assets/d10afa0b-6b0d-43f6-ae43-c3d63e52ed5b)
+
 ### v2.7.3 - 9/21/25
 - Updated the EmulatorJS page's CSS
 - Changed a p tag thing to span
