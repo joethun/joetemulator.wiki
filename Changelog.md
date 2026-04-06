@@ -1,3 +1,7 @@
+### v3.0.1
+- Updated button mappings for PSX to be correct
+- Updated auto-save state intervals
+
 # v3.0.0 - 4/5/26
 There is probably not a single thing that is shared between v2.7.3 and v3.0.0 other than the EmulatorJS build. This update began development on November 16th, 2025. 
 - Library management system instead of having to upload a game every time you reload the page
