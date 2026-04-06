@@ -11,6 +11,7 @@ There is probably not a single thing that is shared between v2.7.3 and v3.0.0 ot
 - Import and export save states
 - Much better UI
 - No longer supports Webretro or Ruffle
+- Changed from Infinity Free hosting to Netlify
 
 New:
 <img alt="image" src="https://github.com/user-attachments/assets/be11ca00-2da3-4945-95d2-329eb5bf79af" />
