@@ -1,5 +1,5 @@
 ### v3.0.1 - 4/6/26
-- Updated button mappings for PSX to be correct
+- Backported PSX button mappings from nightly
 - Updated auto-save state intervals
 
 # v3.0.0 - 4/5/26
