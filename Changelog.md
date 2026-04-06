@@ -1,4 +1,4 @@
-### v3.0.1
+### v3.0.1 - 4/6/26
 - Updated button mappings for PSX to be correct
 - Updated auto-save state intervals
 
