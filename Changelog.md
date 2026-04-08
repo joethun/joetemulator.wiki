@@ -1,7 +1,8 @@
 ### v3.0.2 - 4/7/26
 - Fixed themes page rerendering every time you clicked its sidebar button
 - Updated themes menu so it better matches the rest of the site. **Colors look washed out in the images below**
-- Put themes in rainbow order# 
+- Put themes in rainbow order
+
 New:
 <img alt="image" src="https://github.com/user-attachments/assets/94c96ea3-dbe5-4c6d-8c85-81b95a49912a" />
  
