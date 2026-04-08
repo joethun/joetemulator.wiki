@@ -1,4 +1,4 @@
-## v3.1.0 - 4/7/26
+### v3.0.2 - 4/7/26
 - Fixed themes page rerendering every time you clicked its sidebar button
 - Updated themes menu so it better matches the rest of the site. **Colors look washed out in the images below**
 - Put themes in rainbow order
