@@ -1,3 +1,6 @@
+### v3.0.3 - 4/9/26
+- Make save states delete with the game
+
 ### v3.0.2 - 4/7/26
 - Fixed themes page rerendering every time you clicked its sidebar button
 - Updated themes menu so it better matches the rest of the site. **Colors look washed out in the images below**
