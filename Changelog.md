@@ -1,4 +1,22 @@
-### v3.1.0 is currently in development
+## v3.1.0 - 5/31/26
+Custom RetroArch frontend, save state manager redesign, and many bug fixes and general improvements
+- Custom frontend instead of EmulatorJS
+  - Still uses EmulatorJS cores
+  - Better integration with the site's UI
+  - Better analog and multiplayer controller support than EmulatorJS
+  - Save state on game exit
+  - You now open the save state manager in game
+<img alt="image" src="https://github.com/user-attachments/assets/82a68173-75f3-4171-a8d4-2ac37ecac5f0" />
+
+- Save state manager redesign
+  - Shows a screenshot of game at that point
+  - States export as zips with the game state file and the screenshot
+  - Only says the time instead of the full date on each box
+<img alt="image" src="https://github.com/user-attachments/assets/ed114030-cf4b-4f8e-81db-935717a3050b" />
+
+- General improvements
+  - PSP is now playable now due to hardware rendering
+  - Intellivision support
 
 ### v3.0.3 - 4/9/26
 - Make save states delete with the game
@@ -21,7 +39,6 @@ Old:
 - Updated auto-save state intervals
 
 # v3.0.0 - 4/5/26
-There is probably not a single thing that is shared between v2.7.3 and v3.0.0 other than the EmulatorJS build. This update began development on November 16th, 2025. 
 - Library management system instead of having to upload a game every time you reload the page
 - No longer has useless home and help pages
 - Auto-cover arts
