@@ -1,3 +1,6 @@
+### v3.1.1 - 6/4/26
+- Add warnings for tab closing when you are in a game or uploading one
+
 ## v3.1.0 - 5/31/26
 Custom RetroArch frontend, save state manager redesign, and many bug fixes and general improvements
 - Custom frontend instead of EmulatorJS
