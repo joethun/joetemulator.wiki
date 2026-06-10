@@ -1,5 +1,6 @@
 ### v3.1.2 - 6/9/26
 - Add multi-disc support ([Guide](https://github.com/joethun/joetemulator/wiki/Multi%E2%80%90Disc-Game-Guide))
+- Add melonDS DS (newer melonDS core), comes with microphone support and improved performance
 - Clean up files and update packages
  
 ### v3.1.1 - 6/4/26
