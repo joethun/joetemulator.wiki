@@ -1,3 +1,7 @@
+### v3.1.2 - 6/9/26
+- Add multi-disc support
+- Clean up files and update packages
+ 
 ### v3.1.1 - 6/4/26
 - Add warnings for tab closing when you are in a game or uploading one
 - Add "other" section in the controls menu for things such as the DS microphone or insert coin
