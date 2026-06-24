@@ -1,3 +1,7 @@
+### v3.1.3 - 6/23/26
+- Change uploading overlay on game cards
+- Change system picker and state manager texts
+
 ### v3.1.2 - 6/9/26
 - Add multi-disc support ([Guide](https://github.com/joethun/joetemulator/wiki/Multi%E2%80%90Disc-Game-Guide))
 - Add melonDS DS (newer melonDS core), comes with microphone support and improved performance
