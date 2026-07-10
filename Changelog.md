@@ -1,3 +1,7 @@
+### v3.1.4 - 7/6/26
+- Add "add game" button under no games text
+- Update packages 
+
 ### v3.1.3 - 6/23/26
 - Change uploading overlay on game cards
 - Change system picker and state manager texts
