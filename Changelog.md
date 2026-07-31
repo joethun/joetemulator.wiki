@@ -1,3 +1,6 @@
+### v3.1.5 - 7/25/26
+- Adjust button positions for modals
+
 ### v3.1.4 - 7/6/26
 - Add "add game" button under no games text
 - Update packages 
