@@ -1,3 +1,6 @@
+### v3.1.6 - 9/1/26
+- Fix analog keyboard mapping issues
+ 
 ### v3.1.5 - 7/25/26
 - Adjust button positions for modals
 
