@@ -79,6 +79,12 @@ New:
 Old:
 ![old](https://github.com/user-attachments/assets/d10afa0b-6b0d-43f6-ae43-c3d63e52ed5b)
 
+
+
+***
+
+
+
 ### v2.7.3 - 9/21/25
 - Updated the EmulatorJS page's CSS
 - Changed a p tag thing to span
