@@ -1,3 +1,24 @@
+## v3.2.0 - 9/27/26
+- Add RetroAchievements support
+- You can enable it and log in through the settings page. 
+<img alt="Screenshot_20260927_194517" src="https://github.com/user-attachments/assets/f4edd571-a135-43df-92b0-d6503b543bef" />
+
+- Login Modal
+<img alt="Screenshot_20260927_194616" src="https://github.com/user-attachments/assets/0bfc90e1-606a-48a6-9966-e9aea3c63d5d" />
+
+- The achievement toast will appear when you start the game or get an achievement
+<img alt="Screenshot_20260927_194831" src="https://github.com/user-attachments/assets/7973a331-757e-4621-bc8c-443d86f1f3df" />
+
+- View your achievements for a game through the Game Settings menu or by right clicking a game in your library
+<img alt="Screenshot_20260927_194919" src="https://github.com/user-attachments/assets/515bd4dc-0b4f-4b95-b3df-ba69f937a552" />
+<img alt="Screenshot_20260927_195333" src="https://github.com/user-attachments/assets/c4909e45-c74f-4f98-b556-f28d8efc2bb4" />
+
+- Achievements modal looks like this: 
+<img alt="Screenshot_20260927_195551" src="https://github.com/user-attachments/assets/fae05bfc-b319-4759-8e6a-9bf30561eda1" />
+
+- Clicking on the Game Page button seen in the image above will take you to the game's RetroAchievements page to see more details about it. 
+
+
 ### v3.1.6 - 9/1/26
 - Fix analog keyboard mapping issues
 - Update melonDS DS core to v1.3.1
