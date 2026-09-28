@@ -9,7 +9,7 @@
 - The achievement toast will appear when you start the game or get an achievement
 <img alt="Screenshot_20260927_194831" src="https://github.com/user-attachments/assets/7973a331-757e-4621-bc8c-443d86f1f3df" />
 
-- View your achievements for a game through the Game Settings menu or by right clicking a game in your library
+- View your achievements for a game through the Game Settings menu or by right-clicking a game in your library
 <img alt="Screenshot_20260927_194919" src="https://github.com/user-attachments/assets/515bd4dc-0b4f-4b95-b3df-ba69f937a552" />
 <img alt="Screenshot_20260927_195333" src="https://github.com/user-attachments/assets/c4909e45-c74f-4f98-b556-f28d8efc2bb4" />
 
