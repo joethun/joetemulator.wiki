@@ -9,6 +9,8 @@ New:
 
 - Fix issues with PSP lag when playing from a loaded state
 - Fix multiple game instances being able to run (which would lower performance by having one in the background)
+- Move save states and cover arts to OPFS
+- Make save states delete when you delete a game
 
 
 
