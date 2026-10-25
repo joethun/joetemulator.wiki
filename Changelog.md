@@ -1,3 +1,17 @@
+### v3.2.1 - 10/24/26
+- Update themes to be more consistent with the Indigo one so they look prettier
+
+Old: 
+<img alt="Screenshot_20261024_211322" src="https://github.com/user-attachments/assets/2cf9b909-beec-4008-b765-1795c1e28825" />
+
+New:
+<img alt="Screenshot_20261024_211332" src="https://github.com/user-attachments/assets/4d4e5706-c2f8-418b-ad34-0c736c5625c9" />
+
+- Fix issues with PSP lag when playing from a loaded state
+- Fix multiple game instances being able to run (which would lower performance by having one in the background)
+
+
+
 ## v3.2.0 - 9/27/26
 - Add RetroAchievements support
 - You can enable it and log in through the settings page. 
