@@ -1,3 +1,8 @@
+### v3.2.2 - 11/3/26
+- Make cover art during the game load look like how it does in the library
+- Update cores
+- Update packages
+
 ### v3.2.1 - 10/24/26
 - Update themes to be more consistent with the Indigo one so they look prettier
 
