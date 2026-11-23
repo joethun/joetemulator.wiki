@@ -1,3 +1,8 @@
+### v3.2.3 - 11/23/26
+- Add in-game save support (.sav, .srm)
+- Update the duck logo to be pixel art instead of just using my profile picture
+
+
 ### v3.2.2 - 11/3/26
 - Make cover art during the game load look like how it does in the library
 - Update cores
